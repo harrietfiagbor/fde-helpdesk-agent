@@ -8,15 +8,16 @@ Built with FastAPI and Postgres.
 
 ## Setup
 
-Requires micromamba and Docker. The micromamba env supplies Python and uv;
-uv installs the project's dependencies into `.venv`.
+Requires [uv](https://docs.astral.sh/uv/getting-started/installation/) and
+[Docker](https://docs.docker.com/get-started/get-docker/).
 
 ```sh
-micromamba create -f environment.yml
-micromamba activate fde-helpdesk-agent
 uv sync
 cp .env.example .env
 ```
+
+uv installs everything into `.venv`. If you don't have Python 3.13, uv downloads
+its own copy and leaves your system Python alone.
 
 ## Run
 

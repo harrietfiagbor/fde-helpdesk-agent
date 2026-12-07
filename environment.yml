@@ -1,7 +1,0 @@
-# Supplies Python and uv only. Project dependencies live in pyproject.toml.
-name: fde-helpdesk-agent
-channels:
-  - conda-forge
-dependencies:
-  - python=3.12
-  - uv
